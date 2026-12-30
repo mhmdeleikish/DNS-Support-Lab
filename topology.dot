@@ -1,0 +1,15 @@
+graph G {
+    graph [bgcolor="#f3f6fa", pad=0.4, nodesep=0.38, ranksep=0.64, dpi=150]
+    node [shape=box, style="rounded,filled", fillcolor="#153752", color="#153752", fontcolor=white, fontname="DejaVu Sans Bold", fontsize=11, margin="0.22,0.14"]
+    edge [color="#688099", penwidth=2, fontname="DejaVu Sans", fontsize=10, fontcolor="#193950"]
+
+    rankdir=LR
+    a [label="Client\n192.0.2.10"]
+    b [label="Resolver\n192.0.2.53"]
+    c [label="Before   ·   NXDOMAIN",fillcolor="#9e452a",color="#9e452a"]
+    d [label="After   ·   192.0.2.80",fillcolor="#087568",color="#087568"]
+    a -- b [label="  UDP 53  "]
+    b -- c [label="  24 ms  "]
+    b -- d [label="  18 ms  "]
+
+}
